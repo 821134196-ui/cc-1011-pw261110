@@ -1,0 +1,2297 @@
+{
+  "scenario": "clock_stress",
+  "elapsed_ms": 5733.429,
+  "analysis": {
+    "run_id": "run-31",
+    "workers": [
+      "w00",
+      "w01",
+      "w02",
+      "w03",
+      "w04"
+    ],
+    "rounds": 16,
+    "offsets": {
+      "w00": {
+        "worker": "w00",
+        "offset_ms": -211.565,
+        "error_ms": 2.364,
+        "samples": 16,
+        "usable": true
+      },
+      "w01": {
+        "worker": "w01",
+        "offset_ms": 310.341,
+        "error_ms": 2.18,
+        "samples": 16,
+        "usable": true
+      },
+      "w02": {
+        "worker": "w02",
+        "offset_ms": -1118.757,
+        "error_ms": 2.309,
+        "samples": 16,
+        "usable": true
+      },
+      "w03": {
+        "worker": "w03",
+        "offset_ms": 752.572,
+        "error_ms": 2.673,
+        "samples": 16,
+        "usable": true
+      },
+      "w04": {
+        "worker": "w04",
+        "offset_ms": 1012.959,
+        "error_ms": 2.522,
+        "samples": 16,
+        "usable": true
+      }
+    },
+    "pooled_stage_sigma_ms": {
+      "fetch": 7.78,
+      "compute": 6.06,
+      "comm": 1.0
+    },
+    "verdict_counts": {
+      "data_path": 16
+    },
+    "confidence_counts": {
+      "evidence-backed": 16
+    },
+    "blamed_workers": {
+      "w03": 16
+    },
+    "unknown_rounds": [],
+    "rounds_detail": [
+      {
+        "round": 0,
+        "window": {
+          "round_start_ms": 1.73,
+          "release_ms": 347.68,
+          "duration_ms": 345.95,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 0,
+            "aligned": true,
+            "fetch_ms": 84.2,
+            "wait_ms": null,
+            "compute_ms": 149.21,
+            "work_ms": 233.41,
+            "arrive_ms": 232.49,
+            "ready_ts": 2.38,
+            "arrive_ts": 234.88,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 0,
+            "aligned": true,
+            "fetch_ms": 81.45,
+            "wait_ms": null,
+            "compute_ms": 152.42,
+            "work_ms": 233.87,
+            "arrive_ms": 235.14,
+            "ready_ts": 1.03,
+            "arrive_ts": 236.17,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 0,
+            "aligned": true,
+            "fetch_ms": 101.93,
+            "wait_ms": null,
+            "compute_ms": 150.69,
+            "work_ms": 252.62,
+            "arrive_ms": 254.86,
+            "ready_ts": -1.02,
+            "arrive_ts": 253.84,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 0,
+            "aligned": true,
+            "fetch_ms": 203.94,
+            "wait_ms": null,
+            "compute_ms": 139.76,
+            "work_ms": 343.7,
+            "arrive_ms": 345.92,
+            "ready_ts": 1.17,
+            "arrive_ts": 347.09,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 0,
+            "aligned": true,
+            "fetch_ms": 79.39,
+            "wait_ms": null,
+            "compute_ms": 135.68,
+            "work_ms": 215.07,
+            "arrive_ms": 214.09,
+            "ready_ts": 4.5,
+            "arrive_ts": 218.59,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 0,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 113.14,
+          "evidence": [
+            "[w03 r0] stage_gap: ready -> arrive (critical worker) = 345.9ms",
+            "[w03 r0] peer_compare: fetch exceeds peer median by (15.6 sigma) = 121.1ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 121.1ms above the peer median (15.6 sigma); peer-excess 113.1ms"
+        }
+      },
+      {
+        "round": 1,
+        "window": {
+          "round_start_ms": 350.85,
+          "release_ms": 704.4,
+          "duration_ms": 353.55,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 1,
+            "aligned": true,
+            "fetch_ms": 95.31,
+            "wait_ms": null,
+            "compute_ms": 135.4,
+            "work_ms": 230.71,
+            "arrive_ms": 230.56,
+            "ready_ts": 352.97,
+            "arrive_ts": 583.52,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 1,
+            "aligned": true,
+            "fetch_ms": 88.04,
+            "wait_ms": null,
+            "compute_ms": 159.15,
+            "work_ms": 247.18,
+            "arrive_ms": 244.26,
+            "ready_ts": 354.84,
+            "arrive_ts": 599.1,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 1,
+            "aligned": true,
+            "fetch_ms": 93.45,
+            "wait_ms": null,
+            "compute_ms": 151.35,
+            "work_ms": 244.8,
+            "arrive_ms": 241.82,
+            "ready_ts": 352.23,
+            "arrive_ts": 594.06,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 1,
+            "aligned": true,
+            "fetch_ms": 202.47,
+            "wait_ms": null,
+            "compute_ms": 146.71,
+            "work_ms": 349.19,
+            "arrive_ms": 352.15,
+            "ready_ts": 351.93,
+            "arrive_ts": 704.07,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 1,
+            "aligned": true,
+            "fetch_ms": 77.92,
+            "wait_ms": null,
+            "compute_ms": 160.21,
+            "work_ms": 238.13,
+            "arrive_ms": 233.56,
+            "ready_ts": 352.25,
+            "arrive_ts": 585.81,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 1,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 106.16,
+          "evidence": [
+            "[w03 r1] stage_gap: ready -> arrive (critical worker) = 352.1ms",
+            "[w03 r1] peer_compare: fetch exceeds peer median by (14.4 sigma) = 111.7ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 111.7ms above the peer median (14.4 sigma); peer-excess 106.2ms"
+        }
+      },
+      {
+        "round": 2,
+        "window": {
+          "round_start_ms": 708.45,
+          "release_ms": 1063.54,
+          "duration_ms": 355.09,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 2,
+            "aligned": true,
+            "fetch_ms": 75.6,
+            "wait_ms": null,
+            "compute_ms": 139.72,
+            "work_ms": 215.32,
+            "arrive_ms": 215.23,
+            "ready_ts": 706.74,
+            "arrive_ts": 921.97,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 2,
+            "aligned": true,
+            "fetch_ms": 86.88,
+            "wait_ms": null,
+            "compute_ms": 150.71,
+            "work_ms": 237.59,
+            "arrive_ms": 237.08,
+            "ready_ts": 707.93,
+            "arrive_ts": 945.01,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 2,
+            "aligned": true,
+            "fetch_ms": 79.72,
+            "wait_ms": null,
+            "compute_ms": 143.18,
+            "work_ms": 222.9,
+            "arrive_ms": 225.94,
+            "ready_ts": 706.51,
+            "arrive_ts": 932.45,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 2,
+            "aligned": true,
+            "fetch_ms": 206.21,
+            "wait_ms": null,
+            "compute_ms": 152.2,
+            "work_ms": 358.4,
+            "arrive_ms": 355.99,
+            "ready_ts": 706.29,
+            "arrive_ts": 1062.28,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 2,
+            "aligned": true,
+            "fetch_ms": 96.51,
+            "wait_ms": null,
+            "compute_ms": 154.4,
+            "work_ms": 250.91,
+            "arrive_ms": 251.2,
+            "ready_ts": 707.53,
+            "arrive_ts": 958.73,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 2,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 125.74,
+          "evidence": [
+            "[w03 r2] stage_gap: ready -> arrive (critical worker) = 356.0ms",
+            "[w03 r2] peer_compare: fetch exceeds peer median by (15.8 sigma) = 122.9ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 122.9ms above the peer median (15.8 sigma); peer-excess 125.7ms"
+        }
+      },
+      {
+        "round": 3,
+        "window": {
+          "round_start_ms": 1068.27,
+          "release_ms": 1411.02,
+          "duration_ms": 342.75,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 3,
+            "aligned": true,
+            "fetch_ms": 92.38,
+            "wait_ms": null,
+            "compute_ms": 156.12,
+            "work_ms": 248.49,
+            "arrive_ms": 252.37,
+            "ready_ts": 1069.15,
+            "arrive_ts": 1321.52,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 3,
+            "aligned": true,
+            "fetch_ms": 90.66,
+            "wait_ms": null,
+            "compute_ms": 154.46,
+            "work_ms": 245.11,
+            "arrive_ms": 247.24,
+            "ready_ts": 1067.46,
+            "arrive_ts": 1314.7,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 3,
+            "aligned": true,
+            "fetch_ms": 92.34,
+            "wait_ms": null,
+            "compute_ms": 159.2,
+            "work_ms": 251.54,
+            "arrive_ms": 252.45,
+            "ready_ts": 1067.86,
+            "arrive_ts": 1320.3,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 3,
+            "aligned": true,
+            "fetch_ms": 204.92,
+            "wait_ms": null,
+            "compute_ms": 133.5,
+            "work_ms": 338.42,
+            "arrive_ms": 339.49,
+            "ready_ts": 1069.34,
+            "arrive_ts": 1408.83,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 3,
+            "aligned": true,
+            "fetch_ms": 104.48,
+            "wait_ms": null,
+            "compute_ms": 157.94,
+            "work_ms": 262.42,
+            "arrive_ms": 263.51,
+            "ready_ts": 1068.36,
+            "arrive_ts": 1331.87,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 3,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 90.11,
+          "evidence": [
+            "[w03 r3] stage_gap: ready -> arrive (critical worker) = 339.5ms",
+            "[w03 r3] peer_compare: fetch exceeds peer median by (14.5 sigma) = 112.6ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 112.6ms above the peer median (14.5 sigma); peer-excess 90.1ms"
+        }
+      },
+      {
+        "round": 4,
+        "window": {
+          "round_start_ms": 1414.99,
+          "release_ms": 1776.72,
+          "duration_ms": 361.73,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 4,
+            "aligned": true,
+            "fetch_ms": 88.84,
+            "wait_ms": null,
+            "compute_ms": 162.94,
+            "work_ms": 251.78,
+            "arrive_ms": 251.16,
+            "ready_ts": 1414.77,
+            "arrive_ts": 1665.93,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 4,
+            "aligned": true,
+            "fetch_ms": 91.11,
+            "wait_ms": null,
+            "compute_ms": 138.06,
+            "work_ms": 229.17,
+            "arrive_ms": 229.39,
+            "ready_ts": 1414.29,
+            "arrive_ts": 1643.68,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 4,
+            "aligned": true,
+            "fetch_ms": 77.07,
+            "wait_ms": null,
+            "compute_ms": 158.12,
+            "work_ms": 235.19,
+            "arrive_ms": 238.38,
+            "ready_ts": 1412.87,
+            "arrive_ts": 1651.25,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 4,
+            "aligned": true,
+            "fetch_ms": 204.72,
+            "wait_ms": null,
+            "compute_ms": 157.13,
+            "work_ms": 361.85,
+            "arrive_ms": 359.33,
+            "ready_ts": 1413.42,
+            "arrive_ts": 1772.75,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 4,
+            "aligned": true,
+            "fetch_ms": 96.57,
+            "wait_ms": null,
+            "compute_ms": 139.46,
+            "work_ms": 236.04,
+            "arrive_ms": 235.09,
+            "ready_ts": 1413.16,
+            "arrive_ts": 1648.25,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 4,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 120.56,
+          "evidence": [
+            "[w03 r4] stage_gap: ready -> arrive (critical worker) = 359.3ms",
+            "[w03 r4] peer_compare: fetch exceeds peer median by (14.8 sigma) = 114.7ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 114.7ms above the peer median (14.8 sigma); peer-excess 120.6ms"
+        }
+      },
+      {
+        "round": 5,
+        "window": {
+          "round_start_ms": 1779.33,
+          "release_ms": 2135.92,
+          "duration_ms": 356.59,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 5,
+            "aligned": true,
+            "fetch_ms": 102.24,
+            "wait_ms": null,
+            "compute_ms": 150.47,
+            "work_ms": 252.72,
+            "arrive_ms": 251.3,
+            "ready_ts": 1778.61,
+            "arrive_ts": 2029.91,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 5,
+            "aligned": true,
+            "fetch_ms": 95.45,
+            "wait_ms": null,
+            "compute_ms": 186.58,
+            "work_ms": 282.03,
+            "arrive_ms": 277.29,
+            "ready_ts": 1777.45,
+            "arrive_ts": 2054.74,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 5,
+            "aligned": true,
+            "fetch_ms": 90.84,
+            "wait_ms": null,
+            "compute_ms": 151.34,
+            "work_ms": 242.18,
+            "arrive_ms": 243.08,
+            "ready_ts": 1780.17,
+            "arrive_ts": 2023.25,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 5,
+            "aligned": true,
+            "fetch_ms": 208.67,
+            "wait_ms": null,
+            "compute_ms": 150.27,
+            "work_ms": 358.94,
+            "arrive_ms": 356.3,
+            "ready_ts": 1777.67,
+            "arrive_ts": 2133.98,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 5,
+            "aligned": true,
+            "fetch_ms": 93.47,
+            "wait_ms": null,
+            "compute_ms": 157.41,
+            "work_ms": 250.88,
+            "arrive_ms": 249.3,
+            "ready_ts": 1778.56,
+            "arrive_ts": 2027.86,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 5,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 107.47,
+          "evidence": [
+            "[w03 r5] stage_gap: ready -> arrive (critical worker) = 356.3ms",
+            "[w03 r5] peer_compare: fetch exceeds peer median by (14.7 sigma) = 114.2ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 114.2ms above the peer median (14.7 sigma); peer-excess 107.5ms"
+        }
+      },
+      {
+        "round": 6,
+        "window": {
+          "round_start_ms": 2140.02,
+          "release_ms": 2486.57,
+          "duration_ms": 346.56,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 6,
+            "aligned": true,
+            "fetch_ms": 91.55,
+            "wait_ms": null,
+            "compute_ms": 137.16,
+            "work_ms": 228.7,
+            "arrive_ms": 226.77,
+            "ready_ts": 2141.66,
+            "arrive_ts": 2368.43,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 6,
+            "aligned": true,
+            "fetch_ms": 101.24,
+            "wait_ms": null,
+            "compute_ms": 134.33,
+            "work_ms": 235.58,
+            "arrive_ms": 236.93,
+            "ready_ts": 2138.63,
+            "arrive_ts": 2375.57,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 6,
+            "aligned": true,
+            "fetch_ms": 99.74,
+            "wait_ms": null,
+            "compute_ms": 157.62,
+            "work_ms": 257.36,
+            "arrive_ms": 258.06,
+            "ready_ts": 2140.92,
+            "arrive_ts": 2398.97,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 6,
+            "aligned": true,
+            "fetch_ms": 205.29,
+            "wait_ms": null,
+            "compute_ms": 137.67,
+            "work_ms": 342.96,
+            "arrive_ms": 343.98,
+            "ready_ts": 2142.45,
+            "arrive_ts": 2486.43,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 6,
+            "aligned": true,
+            "fetch_ms": 92.39,
+            "wait_ms": null,
+            "compute_ms": 153.46,
+            "work_ms": 245.85,
+            "arrive_ms": 248.63,
+            "ready_ts": 2142.48,
+            "arrive_ts": 2391.1,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 6,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 102.61,
+          "evidence": [
+            "[w03 r6] stage_gap: ready -> arrive (critical worker) = 344.0ms",
+            "[w03 r6] peer_compare: fetch exceeds peer median by (14.0 sigma) = 109.2ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 109.2ms above the peer median (14.0 sigma); peer-excess 102.6ms"
+        }
+      },
+      {
+        "round": 7,
+        "window": {
+          "round_start_ms": 2487.65,
+          "release_ms": 2846.66,
+          "duration_ms": 359.01,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 7,
+            "aligned": true,
+            "fetch_ms": 98.43,
+            "wait_ms": null,
+            "compute_ms": 136.38,
+            "work_ms": 234.8,
+            "arrive_ms": 237.46,
+            "ready_ts": 2492.22,
+            "arrive_ts": 2729.68,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 7,
+            "aligned": true,
+            "fetch_ms": 88.0,
+            "wait_ms": null,
+            "compute_ms": 147.84,
+            "work_ms": 235.84,
+            "arrive_ms": 234.96,
+            "ready_ts": 2488.04,
+            "arrive_ts": 2723.0,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 7,
+            "aligned": true,
+            "fetch_ms": 97.92,
+            "wait_ms": null,
+            "compute_ms": 142.86,
+            "work_ms": 240.78,
+            "arrive_ms": 244.27,
+            "ready_ts": 2495.36,
+            "arrive_ts": 2739.62,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 7,
+            "aligned": true,
+            "fetch_ms": 215.63,
+            "wait_ms": null,
+            "compute_ms": 145.19,
+            "work_ms": 360.83,
+            "arrive_ms": 357.62,
+            "ready_ts": 2486.67,
+            "arrive_ts": 2844.3,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 7,
+            "aligned": true,
+            "fetch_ms": 105.2,
+            "wait_ms": null,
+            "compute_ms": 148.2,
+            "work_ms": 253.4,
+            "arrive_ms": 251.66,
+            "ready_ts": 2487.83,
+            "arrive_ts": 2739.48,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 7,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 114.1,
+          "evidence": [
+            "[w03 r7] stage_gap: ready -> arrive (critical worker) = 357.6ms",
+            "[w03 r7] peer_compare: fetch exceeds peer median by (15.1 sigma) = 117.5ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 117.5ms above the peer median (15.1 sigma); peer-excess 114.1ms"
+        }
+      },
+      {
+        "round": 8,
+        "window": {
+          "round_start_ms": 2849.29,
+          "release_ms": 3214.93,
+          "duration_ms": 365.64,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 8,
+            "aligned": true,
+            "fetch_ms": 82.8,
+            "wait_ms": null,
+            "compute_ms": 149.51,
+            "work_ms": 232.32,
+            "arrive_ms": 229.47,
+            "ready_ts": 2850.32,
+            "arrive_ts": 3079.8,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 8,
+            "aligned": true,
+            "fetch_ms": 88.04,
+            "wait_ms": null,
+            "compute_ms": 147.62,
+            "work_ms": 235.65,
+            "arrive_ms": 235.5,
+            "ready_ts": 2849.3,
+            "arrive_ts": 3084.8,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 8,
+            "aligned": true,
+            "fetch_ms": 98.52,
+            "wait_ms": null,
+            "compute_ms": 137.65,
+            "work_ms": 236.18,
+            "arrive_ms": 236.44,
+            "ready_ts": 2848.94,
+            "arrive_ts": 3085.37,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 8,
+            "aligned": true,
+            "fetch_ms": 204.44,
+            "wait_ms": null,
+            "compute_ms": 161.8,
+            "work_ms": 366.25,
+            "arrive_ms": 366.81,
+            "ready_ts": 2848.65,
+            "arrive_ts": 3215.46,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 8,
+            "aligned": true,
+            "fetch_ms": 93.71,
+            "wait_ms": null,
+            "compute_ms": 155.33,
+            "work_ms": 249.04,
+            "arrive_ms": 248.69,
+            "ready_ts": 2848.2,
+            "arrive_ts": 3096.89,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 8,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 127.37,
+          "evidence": [
+            "[w03 r8] stage_gap: ready -> arrive (critical worker) = 366.8ms",
+            "[w03 r8] peer_compare: fetch exceeds peer median by (14.6 sigma) = 113.6ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 113.6ms above the peer median (14.6 sigma); peer-excess 127.4ms"
+        }
+      },
+      {
+        "round": 9,
+        "window": {
+          "round_start_ms": 3221.18,
+          "release_ms": 3561.04,
+          "duration_ms": 339.86,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 9,
+            "aligned": true,
+            "fetch_ms": 98.64,
+            "wait_ms": null,
+            "compute_ms": 157.58,
+            "work_ms": 256.22,
+            "arrive_ms": 254.47,
+            "ready_ts": 3219.07,
+            "arrive_ts": 3473.54,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 9,
+            "aligned": true,
+            "fetch_ms": 86.75,
+            "wait_ms": null,
+            "compute_ms": 149.67,
+            "work_ms": 236.43,
+            "arrive_ms": 238.67,
+            "ready_ts": 3218.68,
+            "arrive_ts": 3457.35,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 9,
+            "aligned": true,
+            "fetch_ms": 94.91,
+            "wait_ms": null,
+            "compute_ms": 147.17,
+            "work_ms": 242.08,
+            "arrive_ms": 240.59,
+            "ready_ts": 3222.19,
+            "arrive_ts": 3462.79,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 9,
+            "aligned": true,
+            "fetch_ms": 179.81,
+            "wait_ms": null,
+            "compute_ms": 158.78,
+            "work_ms": 338.59,
+            "arrive_ms": 338.32,
+            "ready_ts": 3222.91,
+            "arrive_ts": 3561.23,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 9,
+            "aligned": true,
+            "fetch_ms": 90.13,
+            "wait_ms": null,
+            "compute_ms": 163.42,
+            "work_ms": 253.55,
+            "arrive_ms": 251.04,
+            "ready_ts": 3218.81,
+            "arrive_ts": 3469.85,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 9,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 92.17,
+          "evidence": [
+            "[w03 r9] stage_gap: ready -> arrive (critical worker) = 338.3ms",
+            "[w03 r9] peer_compare: fetch exceeds peer median by (11.2 sigma) = 87.3ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 87.3ms above the peer median (11.2 sigma); peer-excess 92.2ms"
+        }
+      },
+      {
+        "round": 10,
+        "window": {
+          "round_start_ms": 3567.03,
+          "release_ms": 3919.43,
+          "duration_ms": 352.4,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 10,
+            "aligned": true,
+            "fetch_ms": 90.28,
+            "wait_ms": null,
+            "compute_ms": 150.72,
+            "work_ms": 241.01,
+            "arrive_ms": 239.96,
+            "ready_ts": 3567.38,
+            "arrive_ts": 3807.34,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 10,
+            "aligned": true,
+            "fetch_ms": 91.7,
+            "wait_ms": null,
+            "compute_ms": 155.65,
+            "work_ms": 247.35,
+            "arrive_ms": 248.1,
+            "ready_ts": 3566.78,
+            "arrive_ts": 3814.88,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 10,
+            "aligned": true,
+            "fetch_ms": 93.85,
+            "wait_ms": null,
+            "compute_ms": 144.34,
+            "work_ms": 238.19,
+            "arrive_ms": 236.28,
+            "ready_ts": 3564.11,
+            "arrive_ts": 3800.38,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 10,
+            "aligned": true,
+            "fetch_ms": 199.35,
+            "wait_ms": null,
+            "compute_ms": 150.84,
+            "work_ms": 350.19,
+            "arrive_ms": 349.77,
+            "ready_ts": 3568.13,
+            "arrive_ts": 3917.91,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 10,
+            "aligned": true,
+            "fetch_ms": 84.22,
+            "wait_ms": null,
+            "compute_ms": 154.33,
+            "work_ms": 238.55,
+            "arrive_ms": 240.74,
+            "ready_ts": 3564.04,
+            "arrive_ts": 3804.78,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 10,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 106.26,
+          "evidence": [
+            "[w03 r10] stage_gap: ready -> arrive (critical worker) = 349.8ms",
+            "[w03 r10] peer_compare: fetch exceeds peer median by (13.9 sigma) = 108.4ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 108.4ms above the peer median (13.9 sigma); peer-excess 106.3ms"
+        }
+      },
+      {
+        "round": 11,
+        "window": {
+          "round_start_ms": 3920.69,
+          "release_ms": 4286.69,
+          "duration_ms": 366.0,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 11,
+            "aligned": true,
+            "fetch_ms": 102.61,
+            "wait_ms": null,
+            "compute_ms": 141.26,
+            "work_ms": 243.87,
+            "arrive_ms": 244.69,
+            "ready_ts": 3921.93,
+            "arrive_ts": 4166.61,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 11,
+            "aligned": true,
+            "fetch_ms": 80.91,
+            "wait_ms": null,
+            "compute_ms": 156.2,
+            "work_ms": 237.11,
+            "arrive_ms": 239.27,
+            "ready_ts": 3926.28,
+            "arrive_ts": 4165.55,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 11,
+            "aligned": true,
+            "fetch_ms": 81.7,
+            "wait_ms": null,
+            "compute_ms": 153.24,
+            "work_ms": 234.94,
+            "arrive_ms": 235.77,
+            "ready_ts": 3920.39,
+            "arrive_ts": 4156.17,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 11,
+            "aligned": true,
+            "fetch_ms": 210.86,
+            "wait_ms": null,
+            "compute_ms": 153.62,
+            "work_ms": 364.48,
+            "arrive_ms": 362.99,
+            "ready_ts": 3920.51,
+            "arrive_ts": 4283.5,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 11,
+            "aligned": true,
+            "fetch_ms": 98.4,
+            "wait_ms": null,
+            "compute_ms": 132.18,
+            "work_ms": 230.58,
+            "arrive_ms": 228.33,
+            "ready_ts": 3922.05,
+            "arrive_ts": 4150.38,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 11,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 125.69,
+          "evidence": [
+            "[w03 r11] stage_gap: ready -> arrive (critical worker) = 363.0ms",
+            "[w03 r11] peer_compare: fetch exceeds peer median by (15.5 sigma) = 120.8ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 120.8ms above the peer median (15.5 sigma); peer-excess 125.7ms"
+        }
+      },
+      {
+        "round": 12,
+        "window": {
+          "round_start_ms": 4289.15,
+          "release_ms": 4653.83,
+          "duration_ms": 364.68,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 12,
+            "aligned": true,
+            "fetch_ms": 81.72,
+            "wait_ms": null,
+            "compute_ms": 152.72,
+            "work_ms": 234.44,
+            "arrive_ms": 234.35,
+            "ready_ts": 4286.46,
+            "arrive_ts": 4520.81,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 12,
+            "aligned": true,
+            "fetch_ms": 91.13,
+            "wait_ms": null,
+            "compute_ms": 159.02,
+            "work_ms": 250.16,
+            "arrive_ms": 250.39,
+            "ready_ts": 4288.31,
+            "arrive_ts": 4538.7,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 12,
+            "aligned": true,
+            "fetch_ms": 82.56,
+            "wait_ms": null,
+            "compute_ms": 158.91,
+            "work_ms": 241.47,
+            "arrive_ms": 238.44,
+            "ready_ts": 4293.12,
+            "arrive_ts": 4531.56,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 12,
+            "aligned": true,
+            "fetch_ms": 213.57,
+            "wait_ms": null,
+            "compute_ms": 149.13,
+            "work_ms": 362.7,
+            "arrive_ms": 361.72,
+            "ready_ts": 4291.4,
+            "arrive_ts": 4653.12,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 12,
+            "aligned": true,
+            "fetch_ms": 77.36,
+            "wait_ms": null,
+            "compute_ms": 153.62,
+            "work_ms": 230.99,
+            "arrive_ms": 230.64,
+            "ready_ts": 4289.65,
+            "arrive_ts": 4520.3,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 12,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 123.31,
+          "evidence": [
+            "[w03 r12] stage_gap: ready -> arrive (critical worker) = 361.7ms",
+            "[w03 r12] peer_compare: fetch exceeds peer median by (16.9 sigma) = 131.4ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 131.4ms above the peer median (16.9 sigma); peer-excess 123.3ms"
+        }
+      },
+      {
+        "round": 13,
+        "window": {
+          "round_start_ms": 4656.19,
+          "release_ms": 5015.69,
+          "duration_ms": 359.5,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 13,
+            "aligned": true,
+            "fetch_ms": 70.99,
+            "wait_ms": null,
+            "compute_ms": 159.51,
+            "work_ms": 230.5,
+            "arrive_ms": 225.82,
+            "ready_ts": 4659.22,
+            "arrive_ts": 4885.04,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 13,
+            "aligned": true,
+            "fetch_ms": 83.72,
+            "wait_ms": null,
+            "compute_ms": 127.45,
+            "work_ms": 211.18,
+            "arrive_ms": 214.56,
+            "ready_ts": 4659.37,
+            "arrive_ts": 4873.92,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 13,
+            "aligned": true,
+            "fetch_ms": 79.2,
+            "wait_ms": null,
+            "compute_ms": 164.41,
+            "work_ms": 243.61,
+            "arrive_ms": 246.93,
+            "ready_ts": 4660.21,
+            "arrive_ts": 4907.14,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 13,
+            "aligned": true,
+            "fetch_ms": 208.16,
+            "wait_ms": null,
+            "compute_ms": 149.83,
+            "work_ms": 357.99,
+            "arrive_ms": 358.88,
+            "ready_ts": 4657.34,
+            "arrive_ts": 5016.22,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 13,
+            "aligned": true,
+            "fetch_ms": 75.05,
+            "wait_ms": null,
+            "compute_ms": 155.57,
+            "work_ms": 230.62,
+            "arrive_ms": 226.44,
+            "ready_ts": 4658.23,
+            "arrive_ts": 4884.66,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 13,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 124.21,
+          "evidence": [
+            "[w03 r13] stage_gap: ready -> arrive (critical worker) = 358.9ms",
+            "[w03 r13] peer_compare: fetch exceeds peer median by (16.9 sigma) = 131.0ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 131.0ms above the peer median (16.9 sigma); peer-excess 124.2ms"
+        }
+      },
+      {
+        "round": 14,
+        "window": {
+          "round_start_ms": 5024.4,
+          "release_ms": 5358.96,
+          "duration_ms": 334.56,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 14,
+            "aligned": true,
+            "fetch_ms": 84.47,
+            "wait_ms": null,
+            "compute_ms": 140.43,
+            "work_ms": 224.9,
+            "arrive_ms": 224.89,
+            "ready_ts": 5021.89,
+            "arrive_ts": 5246.78,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 14,
+            "aligned": true,
+            "fetch_ms": 100.27,
+            "wait_ms": null,
+            "compute_ms": 150.99,
+            "work_ms": 251.26,
+            "arrive_ms": 254.62,
+            "ready_ts": 5021.75,
+            "arrive_ts": 5276.38,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 14,
+            "aligned": true,
+            "fetch_ms": 99.98,
+            "wait_ms": null,
+            "compute_ms": 142.68,
+            "work_ms": 242.67,
+            "arrive_ms": 239.42,
+            "ready_ts": 5019.25,
+            "arrive_ts": 5258.67,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 14,
+            "aligned": true,
+            "fetch_ms": 199.58,
+            "wait_ms": null,
+            "compute_ms": 137.87,
+            "work_ms": 337.46,
+            "arrive_ms": 338.58,
+            "ready_ts": 5020.89,
+            "arrive_ts": 5359.47,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 14,
+            "aligned": true,
+            "fetch_ms": 99.81,
+            "wait_ms": null,
+            "compute_ms": 151.21,
+            "work_ms": 251.03,
+            "arrive_ms": 250.77,
+            "ready_ts": 5022.94,
+            "arrive_ts": 5273.71,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 14,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 91.85,
+          "evidence": [
+            "[w03 r14] stage_gap: ready -> arrive (critical worker) = 338.6ms",
+            "[w03 r14] peer_compare: fetch exceeds peer median by (12.8 sigma) = 99.7ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 99.7ms above the peer median (12.8 sigma); peer-excess 91.8ms"
+        }
+      },
+      {
+        "round": 15,
+        "window": {
+          "round_start_ms": 5364.16,
+          "release_ms": 5729.23,
+          "duration_ms": 365.07,
+          "coordinator_timed_out": false,
+          "unreported_in_log": []
+        },
+        "workers": {
+          "w00": {
+            "worker": "w00",
+            "round": 15,
+            "aligned": true,
+            "fetch_ms": 96.26,
+            "wait_ms": null,
+            "compute_ms": 144.15,
+            "work_ms": 240.42,
+            "arrive_ms": 242.71,
+            "ready_ts": 5363.75,
+            "arrive_ts": 5606.47,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w01": {
+            "worker": "w01",
+            "round": 15,
+            "aligned": true,
+            "fetch_ms": 85.14,
+            "wait_ms": null,
+            "compute_ms": 163.07,
+            "work_ms": 248.21,
+            "arrive_ms": 248.72,
+            "ready_ts": 5365.63,
+            "arrive_ts": 5614.35,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w02": {
+            "worker": "w02",
+            "round": 15,
+            "aligned": true,
+            "fetch_ms": 90.97,
+            "wait_ms": null,
+            "compute_ms": 140.58,
+            "work_ms": 231.55,
+            "arrive_ms": 233.66,
+            "ready_ts": 5364.76,
+            "arrive_ts": 5598.42,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w03": {
+            "worker": "w03",
+            "round": 15,
+            "aligned": true,
+            "fetch_ms": 210.68,
+            "wait_ms": null,
+            "compute_ms": 150.98,
+            "work_ms": 361.65,
+            "arrive_ms": 361.35,
+            "ready_ts": 5366.52,
+            "arrive_ts": 5727.87,
+            "dominant_stage": null,
+            "alignment_note": ""
+          },
+          "w04": {
+            "worker": "w04",
+            "round": 15,
+            "aligned": true,
+            "fetch_ms": 101.18,
+            "wait_ms": null,
+            "compute_ms": 152.15,
+            "work_ms": 253.33,
+            "arrive_ms": 252.27,
+            "ready_ts": 5365.06,
+            "arrive_ts": 5617.33,
+            "dominant_stage": null,
+            "alignment_note": ""
+          }
+        },
+        "unreported_workers": [],
+        "verdict": {
+          "round": 15,
+          "verdict": "data_path",
+          "confidence": "evidence-backed",
+          "critical_worker": "w03",
+          "excess_ms": 119.58,
+          "evidence": [
+            "[w03 r15] stage_gap: ready -> arrive (critical worker) = 361.4ms",
+            "[w03 r15] peer_compare: fetch exceeds peer median by (15.1 sigma) = 117.1ms"
+          ],
+          "unknowns": [],
+          "note": "w03 arrives last; its fetch stage is 117.1ms above the peer median (15.1 sigma); peer-excess 119.6ms"
+        }
+      }
+    ]
+  },
+  "ground_truth": {
+    "scenario": {
+      "workers": 5,
+      "rounds": 16,
+      "prefetch_depth": 0,
+      "slow": [
+        {
+          "worker": "w03",
+          "kind": "fetch",
+          "magnitude_ms": 120,
+          "rounds": null
+        }
+      ],
+      "silent": {},
+      "probe_only": {}
+    },
+    "rounds": [
+      {
+        "round": 0,
+        "release_true_ms": 347.628,
+        "max_arrival_true_ms": 347.628,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 235.572,
+          "w01": 234.874,
+          "w02": 251.864,
+          "w03": 347.628,
+          "w04": 220.045
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 89.038,
+            "comm": 0.0,
+            "compute": 145.534
+          },
+          "w01": {
+            "fetch": 82.322,
+            "comm": 0.0,
+            "compute": 151.552
+          },
+          "w02": {
+            "fetch": 99.492,
+            "comm": 0.0,
+            "compute": 151.372
+          },
+          "w03": {
+            "fetch": 202.055,
+            "comm": 0.0,
+            "compute": 144.573
+          },
+          "w04": {
+            "fetch": 83.893,
+            "comm": 0.0,
+            "compute": 135.152
+          }
+        }
+      },
+      {
+        "round": 1,
+        "release_true_ms": 702.976,
+        "max_arrival_true_ms": 702.976,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 584.119,
+          "w01": 600.436,
+          "w02": 595.342,
+          "w03": 702.976,
+          "w04": 588.467
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 97.741,
+            "comm": 0.0,
+            "compute": 133.75
+          },
+          "w01": {
+            "fetch": 91.561,
+            "comm": 0.0,
+            "compute": 156.247
+          },
+          "w02": {
+            "fetch": 95.174,
+            "comm": 0.0,
+            "compute": 147.54
+          },
+          "w03": {
+            "fetch": 203.03,
+            "comm": 0.0,
+            "compute": 147.318
+          },
+          "w04": {
+            "fetch": 77.59,
+            "comm": 0.0,
+            "compute": 158.249
+          }
+        }
+      },
+      {
+        "round": 2,
+        "release_true_ms": 1062.98,
+        "max_arrival_true_ms": 1062.98,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 923.621,
+          "w01": 947.023,
+          "w02": 930.061,
+          "w03": 1062.98,
+          "w04": 957.973
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 73.023,
+            "comm": 0.0,
+            "compute": 142.622
+          },
+          "w01": {
+            "fetch": 86.411,
+            "comm": 0.0,
+            "compute": 152.635
+          },
+          "w02": {
+            "fetch": 78.947,
+            "comm": 0.0,
+            "compute": 143.138
+          },
+          "w03": {
+            "fetch": 203.453,
+            "comm": 0.0,
+            "compute": 151.551
+          },
+          "w04": {
+            "fetch": 97.077,
+            "comm": 0.0,
+            "compute": 152.92
+          }
+        }
+      },
+      {
+        "round": 3,
+        "release_true_ms": 1408.513,
+        "max_arrival_true_ms": 1408.513,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 1319.726,
+          "w01": 1314.874,
+          "w02": 1320.572,
+          "w03": 1408.513,
+          "w04": 1330.971
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 91.156,
+            "comm": 0.0,
+            "compute": 160.59
+          },
+          "w01": {
+            "fetch": 90.548,
+            "comm": 0.0,
+            "compute": 156.346
+          },
+          "w02": {
+            "fetch": 93.653,
+            "comm": 0.0,
+            "compute": 158.939
+          },
+          "w03": {
+            "fetch": 206.529,
+            "comm": 0.0,
+            "compute": 134.004
+          },
+          "w04": {
+            "fetch": 102.766,
+            "comm": 0.0,
+            "compute": 160.225
+          }
+        }
+      },
+      {
+        "round": 4,
+        "release_true_ms": 1774.753,
+        "max_arrival_true_ms": 1774.753,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 1667.084,
+          "w01": 1645.206,
+          "w02": 1650.752,
+          "w03": 1774.753,
+          "w04": 1647.586
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 93.817,
+            "comm": 0.0,
+            "compute": 159.754
+          },
+          "w01": {
+            "fetch": 92.076,
+            "comm": 0.0,
+            "compute": 139.617
+          },
+          "w02": {
+            "fetch": 78.72,
+            "comm": 0.0,
+            "compute": 158.519
+          },
+          "w03": {
+            "fetch": 203.651,
+            "comm": 0.0,
+            "compute": 157.589
+          },
+          "w04": {
+            "fetch": 96.812,
+            "comm": 0.0,
+            "compute": 137.26
+          }
+        }
+      },
+      {
+        "round": 5,
+        "release_true_ms": 2136.61,
+        "max_arrival_true_ms": 2136.61,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 2028.892,
+          "w01": 2056.639,
+          "w02": 2023.405,
+          "w03": 2136.61,
+          "w04": 2027.984
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 99.223,
+            "comm": 0.0,
+            "compute": 149.917
+          },
+          "w01": {
+            "fetch": 93.491,
+            "comm": 0.0,
+            "compute": 183.395
+          },
+          "w02": {
+            "fetch": 92.334,
+            "comm": 0.0,
+            "compute": 151.318
+          },
+          "w03": {
+            "fetch": 209.355,
+            "comm": 0.0,
+            "compute": 147.502
+          },
+          "w04": {
+            "fetch": 93.008,
+            "comm": 0.0,
+            "compute": 155.223
+          }
+        }
+      },
+      {
+        "round": 6,
+        "release_true_ms": 2486.935,
+        "max_arrival_true_ms": 2486.935,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 2371.705,
+          "w01": 2378.291,
+          "w02": 2397.187,
+          "w03": 2486.935,
+          "w04": 2390.355
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 92.82,
+            "comm": 0.0,
+            "compute": 137.276
+          },
+          "w01": {
+            "fetch": 95.844,
+            "comm": 0.0,
+            "compute": 140.837
+          },
+          "w02": {
+            "fetch": 98.948,
+            "comm": 0.0,
+            "compute": 156.629
+          },
+          "w03": {
+            "fetch": 207.165,
+            "comm": 0.0,
+            "compute": 138.16
+          },
+          "w04": {
+            "fetch": 93.644,
+            "comm": 0.0,
+            "compute": 155.101
+          }
+        }
+      },
+      {
+        "round": 7,
+        "release_true_ms": 2844.034,
+        "max_arrival_true_ms": 2844.034,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 2728.911,
+          "w01": 2724.76,
+          "w02": 2736.248,
+          "w03": 2844.034,
+          "w04": 2741.275
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 98.87,
+            "comm": 0.0,
+            "compute": 138.105
+          },
+          "w01": {
+            "fetch": 85.782,
+            "comm": 0.0,
+            "compute": 147.043
+          },
+          "w02": {
+            "fetch": 103.711,
+            "comm": 0.0,
+            "compute": 140.602
+          },
+          "w03": {
+            "fetch": 210.898,
+            "comm": 0.0,
+            "compute": 141.201
+          },
+          "w04": {
+            "fetch": 99.804,
+            "comm": 0.0,
+            "compute": 149.536
+          }
+        }
+      },
+      {
+        "round": 8,
+        "release_true_ms": 3214.762,
+        "max_arrival_true_ms": 3214.762,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 3080.455,
+          "w01": 3083.346,
+          "w02": 3084.016,
+          "w03": 3214.762,
+          "w04": 3096.777
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 85.122,
+            "comm": 0.0,
+            "compute": 146.299
+          },
+          "w01": {
+            "fetch": 86.566,
+            "comm": 0.0,
+            "compute": 147.746
+          },
+          "w02": {
+            "fetch": 97.41,
+            "comm": 0.0,
+            "compute": 137.573
+          },
+          "w03": {
+            "fetch": 207.251,
+            "comm": 0.0,
+            "compute": 158.477
+          },
+          "w04": {
+            "fetch": 90.061,
+            "comm": 0.0,
+            "compute": 157.681
+          }
+        }
+      },
+      {
+        "round": 9,
+        "release_true_ms": 3561.605,
+        "max_arrival_true_ms": 3561.605,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 3474.056,
+          "w01": 3456.4,
+          "w02": 3466.421,
+          "w03": 3561.605,
+          "w04": 3470.587
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 98.621,
+            "comm": 0.0,
+            "compute": 155.673
+          },
+          "w01": {
+            "fetch": 85.383,
+            "comm": 0.0,
+            "compute": 151.256
+          },
+          "w02": {
+            "fetch": 98.356,
+            "comm": 0.0,
+            "compute": 148.303
+          },
+          "w03": {
+            "fetch": 183.66,
+            "comm": 0.0,
+            "compute": 158.183
+          },
+          "w04": {
+            "fetch": 90.239,
+            "comm": 0.0,
+            "compute": 160.586
+          }
+        }
+      },
+      {
+        "round": 10,
+        "release_true_ms": 3918.161,
+        "max_arrival_true_ms": 3918.161,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 3808.023,
+          "w01": 3812.782,
+          "w02": 3799.839,
+          "w03": 3918.161,
+          "w04": 3803.828
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 94.209,
+            "comm": 0.0,
+            "compute": 147.209
+          },
+          "w01": {
+            "fetch": 89.237,
+            "comm": 0.0,
+            "compute": 156.941
+          },
+          "w02": {
+            "fetch": 90.76,
+            "comm": 0.0,
+            "compute": 142.475
+          },
+          "w03": {
+            "fetch": 203.578,
+            "comm": 0.0,
+            "compute": 147.979
+          },
+          "w04": {
+            "fetch": 82.244,
+            "comm": 0.0,
+            "compute": 154.979
+          }
+        }
+      },
+      {
+        "round": 11,
+        "release_true_ms": 4283.89,
+        "max_arrival_true_ms": 4283.89,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 4166.197,
+          "w01": 4166.324,
+          "w02": 4155.261,
+          "w03": 4283.89,
+          "w04": 4150.811
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 104.293,
+            "comm": 0.0,
+            "compute": 138.742
+          },
+          "w01": {
+            "fetch": 84.736,
+            "comm": 0.0,
+            "compute": 158.427
+          },
+          "w02": {
+            "fetch": 78.223,
+            "comm": 0.0,
+            "compute": 153.876
+          },
+          "w03": {
+            "fetch": 208.656,
+            "comm": 0.0,
+            "compute": 152.073
+          },
+          "w04": {
+            "fetch": 95.925,
+            "comm": 0.0,
+            "compute": 131.724
+          }
+        }
+      },
+      {
+        "round": 12,
+        "release_true_ms": 4652.817,
+        "max_arrival_true_ms": 4652.817,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 4518.925,
+          "w01": 4537.214,
+          "w02": 4533.951,
+          "w03": 4652.817,
+          "w04": 4519.931
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 80.624,
+            "comm": 0.0,
+            "compute": 149.411
+          },
+          "w01": {
+            "fetch": 92.24,
+            "comm": 0.0,
+            "compute": 156.084
+          },
+          "w02": {
+            "fetch": 86.787,
+            "comm": 0.0,
+            "compute": 158.274
+          },
+          "w03": {
+            "fetch": 215.996,
+            "comm": 0.0,
+            "compute": 147.93
+          },
+          "w04": {
+            "fetch": 81.616,
+            "comm": 0.0,
+            "compute": 149.426
+          }
+        }
+      },
+      {
+        "round": 13,
+        "release_true_ms": 5016.652,
+        "max_arrival_true_ms": 5016.652,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 4886.887,
+          "w01": 4872.645,
+          "w02": 4903.681,
+          "w03": 5016.652,
+          "w04": 4888.123
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 74.87,
+            "comm": 0.0,
+            "compute": 154.2
+          },
+          "w01": {
+            "fetch": 85.399,
+            "comm": 0.0,
+            "compute": 129.429
+          },
+          "w02": {
+            "fetch": 84.097,
+            "comm": 0.0,
+            "compute": 161.767
+          },
+          "w03": {
+            "fetch": 207.738,
+            "comm": 0.0,
+            "compute": 151.097
+          },
+          "w04": {
+            "fetch": 75.479,
+            "comm": 0.0,
+            "compute": 154.827
+          }
+        }
+      },
+      {
+        "round": 14,
+        "release_true_ms": 5359.783,
+        "max_arrival_true_ms": 5359.783,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 5248.108,
+          "w01": 5274.204,
+          "w02": 5261.594,
+          "w03": 5359.783,
+          "w04": 5274.281
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 82.603,
+            "comm": 0.0,
+            "compute": 143.853
+          },
+          "w01": {
+            "fetch": 99.65,
+            "comm": 0.0,
+            "compute": 152.902
+          },
+          "w02": {
+            "fetch": 99.068,
+            "comm": 0.0,
+            "compute": 140.875
+          },
+          "w03": {
+            "fetch": 199.26,
+            "comm": 0.0,
+            "compute": 138.871
+          },
+          "w04": {
+            "fetch": 99.951,
+            "comm": 0.0,
+            "compute": 152.678
+          }
+        }
+      },
+      {
+        "round": 15,
+        "release_true_ms": 5728.429,
+        "max_arrival_true_ms": 5728.429,
+        "unreported": [],
+        "timed_out": false,
+        "arrivals_reported": 5,
+        "arrivals_true": {
+          "w00": 5606.365,
+          "w01": 5615.672,
+          "w02": 5597.755,
+          "w03": 5728.429,
+          "w04": 5618.024
+        },
+        "stages_true": {
+          "w00": {
+            "fetch": 93.991,
+            "comm": 0.0,
+            "compute": 147.591
+          },
+          "w01": {
+            "fetch": 88.574,
+            "comm": 0.0,
+            "compute": 162.316
+          },
+          "w02": {
+            "fetch": 91.318,
+            "comm": 0.0,
+            "compute": 141.654
+          },
+          "w03": {
+            "fetch": 213.731,
+            "comm": 0.0,
+            "compute": 149.915
+          },
+          "w04": {
+            "fetch": 99.551,
+            "comm": 0.0,
+            "compute": 153.691
+          }
+        }
+      }
+    ],
+    "elapsed_true_ms": 5733.429
+  }
+}
